@@ -1,0 +1,172 @@
+{
+  "contexto_global": {
+    "tema": "Fantasia Clássica + Runeterra (Níveis 1-10) -> Continente Wuxia (Nível 10+)",
+    "ameaca_atual": "Experimentos com Cristais Negros e as Runas Globais",
+    "foco_da_sessao": "Preparação da aventura inicial (Níveis 1-4)"
+  },
+  "locais": {
+    "A Teocracia": {
+      "descricao": "Reino extremista que faz experimentos com Cristais Negros em seus soldados. Inimigos do Tier 1."
+    },
+    "As Terras Mortas": {
+      "descricao": "O antigo reino do Rei Caído, agora um deserto de mortos-vivos."
+    },
+    "Continente Oriental": {
+      "descricao": "Terra mítica inspirada em Wuxia. Onde a magia flui através do Ki. Destino futuro."
+    },
+    "Torre Temporal": {
+      "descricao": "Uma estrutura antiga que serve como um laboratório para estudos mágicos, especialmente relacionados ao tempo e à previsão do futuro.",
+      "tipo": "calabouco",
+      "regiao_pai": "Continente Oriental"
+    },
+    "Teocracia": {
+      "descricao": "Um local sagrado e estudioso, onde os magos buscam compreender os mistérios das runas globais.",
+      "tipo": "cidade",
+      "regiao_pai": "Continente Oriental"
+    },
+    "Base do Ryze": {
+      "descricao": "Um local de pesquisa e desenvolvimento, onde Ryze trabalha em projetos secretos relacionados às runas globais.",
+      "tipo": "cidade",
+      "regiao_pai": "Continente Oriental"
+    }
+  },
+  "npcs": {
+    "O Rei Caído": {
+      "status": "vivo",
+      "descricao": "Um ex-rei que agora lidera a Teocracia, buscando poder através de artefatos mágicos.",
+      "relacao": "Inimigo",
+      "localizacao": "Teocracia"
+    },
+    "Ryze": {
+      "status": "vivo",
+      "descricao": "Um mago ambicioso e inteligente, que busca entender e controlar o poder das runas globais.",
+      "relacao": "Aliado",
+      "localizacao": "Base do Ryze",
+      "afiliacao": null
+    },
+    "Crystal Champion": {
+      "status": "vivo",
+      "descricao": "Puppet controlled by crystal dust, fueled by addiction.",
+      "relacao": "Boss Fight"
+    },
+    "Zilean": {
+      "status": "vivo",
+      "descricao": "Um mago estudioso e sábio, especializado em previsão do futuro e manipulação de energia mística.",
+      "relacao": "Aliado",
+      "localizacao": "Torre Temporal",
+      "afiliacao": null
+    },
+    "Eleanor Escuridão": {
+      "status": "vivo",
+      "descricao": "Eleanor é uma maga sombria que serviu ao Rei Caído antes de sua queda e agora trabalha em segredo para a Teocracia, manipulando cristais negros para obter poderes sobrenaturais. Ela se especializou na criação de criaturas perversas usando os restos mortais dos soldados que falharam nos experimentos com cristais.",
+      "relacao": "Inimiga",
+      "localizacao": "Teocracia"
+    },
+    "Marcus Ferro Forte": {
+      "status": "vivo",
+      "descricao": "Marcus é um ex-guerreiro da Teocracia que, após uma mutação causada por um cristal negro, ganhou força sobre-humana e imunidade a certos tipos de danos físicos. Ele agora serve como líder de um grupo de mercenários corruptos financiados pela Teocracia para intimidar os aldeões e eliminar quem se opõe aos experimentos.",
+      "relacao": "Inimigo",
+      "localizacao": "As Terras Mortas"
+    }
+  },
+  "quests": [
+    {
+      "nome": "O Culto dos Cristais Negros",
+      "status": "em_preparacao",
+      "descricao": "A Teocracia usa cristais para infundir poderes (Hail of Blades, Predator, Dark Harvest, Thunderlord) em cobaias. Cobaias fracas perdem a racionalidade e desintegram. Os jogadores e Ryze precisam investigar."
+    },
+    {
+      "nome": "A Busca pelas Pérolas Sagradas",
+      "status": "ativa",
+      "descricao": "Os jogadores recebem um enigmático bilhete de Elara Sussurro do Vento, que descreve a existência de três pérolas mágicas roubadas e o perigo da sua recuperação. A missão os leva para dentro de um antigo castelo no Continente Oriental.",
+      "npcs_envolvidos": [
+        "Elara Sussurro do Vento",
+        "O Profeta Ancião"
+      ],
+      "locais_envolvidos": [
+        "Continente Oriental"
+      ]
+    },
+    {
+      "nome": "Investigating the Forest",
+      "status": "em_preparacao",
+      "descricao": "Players must investigate the source of violent animals in the forest and uncover the connection to the Teocracia's experiments."
+    },
+    {
+      "nome": "Uncovering the Crystal Dust Ring",
+      "status": "em_preparacao",
+      "descricao": "Investigate the illegal fighting ring and confront the mercantile boss."
+    },
+    {
+      "nome": "O Ritual de Acesso",
+      "status": "em_preparacao",
+      "descricao": "Os jogadores devem aprender o ritual com Ryze para poder acessar a torre de Zilean.",
+      "npcs_envolvidos": [
+        "Ryze"
+      ],
+      "locais_envolvidos": [
+        "A Teocracia"
+      ]
+    },
+    {
+      "nome": "Investigar as Cobaias do Exército",
+      "status": "ativa",
+      "descricao": "Os jogadores entram na torre e encontram Zilean. Ele lhes explica a situação e pede que investiguem o exército da Teocracia, que está usando cristais negros para infundir poderes em cobaias.",
+      "npcs_envolvidos": [
+        "Zilean"
+      ],
+      "locais_envolvidos": [
+        "Torre Temporal"
+      ]
+    },
+    {
+      "nome": "Recolher Informações",
+      "status": "ativa",
+      "descricao": "Zilean marcará um membro do exército como uma pessoa potencialmente capaz de desafiar a causalidade. Os jogadores terão que infiltrar o exército, recolher informações e relatar os resultados para Zilean.",
+      "npcs_envolvidos": [
+        "Zilean"
+      ],
+      "locais_envolvidos": [
+        "A Teocracia"
+      ]
+    },
+    {
+      "nome": "Investigação do Fragmento do Poder da Runa Global",
+      "status": "em_preparacao",
+      "descricao": "Os jogadores devem investigar o fragmento, entender seu poder e suas potencialidades.",
+      "npcs_envolvidos": [
+        "Zilean",
+        "Ryze"
+      ],
+      "locais_envolvidos": [
+        "Teocracia",
+        "Torre Temporal",
+        "Base do Ryze"
+      ]
+    },
+    {
+      "nome": "Investigação dos Animais Raivosos",
+      "status": "ativa",
+      "descricao": "Os jogadores recebem relatos de aldeões sobre animais agressivos e estranhamente poderosos que atacam sem motivo aparente nas florestas próximas. Eles descobrem que esses animais foram modificados por cristais negros, tornando-se mais fortes e raivosos.",
+      "npcs_envolvidos": [
+        "Marcus Ferro Forte",
+        "Eleanor Escuridão"
+      ],
+      "locais_envolvidos": [
+        "As Terras Mortas"
+      ]
+    },
+    {
+      "nome": "Investigação do Circulo de Luta Ilegal",
+      "status": "ativa",
+      "descricao": "Os jogadores ouvem rumores sobre um grupo ilegal que organiza lutas com criaturas sobrenaturais em um local remoto. Eles percebem que essas criaturas são similares aos animais raivosos encontrados nas florestas.",
+      "npcs_envolvidos": [
+        "Marcus Ferro Forte",
+        "Eleanor Escuridão"
+      ],
+      "locais_envolvidos": [
+        "As Terras Mortas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "contexto_global": {},
+  "locais": {},
+  "npcs": {
+    "Sarah": {
+      "status": "vivo",
+      "descricao": "Feiticeira nível 10, usa principalmente Carisma para lançar feitiços.",
+      "relacao": "Aliado",
+      "localizacao": "",
+      "afiliacao": ""
+    }
+  },
+  "quests": [
+    {
+      "nome": "Treinamento sob o Mestre Elfo",
+      "status": "concluida",
+      "descricao": "Sarah foi treinada por um elfo mago, adquirindo habilidades avançadas em feitiços e resistências mágicas.",
+      "npcs_envolvidos": [
+        "Sarah"
+      ],
+      "locais_envolvidos": []
+    }
+  ]
+}

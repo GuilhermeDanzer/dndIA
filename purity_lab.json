@@ -1,0 +1,963 @@
+{
+  "contexto_global": {
+    "tema": "Magia e batalhas entre avatares",
+    "ameaca_atual": "Ação de Shub-Niggurath e C'Thulu",
+    "foco_da_sessao": "Confronto com primordiais e resolução de dilemas"
+  },
+  "locais": {
+    "Aiur": {
+      "descricao": "Um reino encontrado e construído por heróis conquistadores de diversos lugares, conhecida como a terra onde o éter é fértil.",
+      "tipo": "reino",
+      "regiao_pai": null
+    },
+    "Vestral": {
+      "descricao": "O próximo continente alvo do império Bathedon, devastado permanentemente após ser atingido pela barreira mágica de Aiur cair.",
+      "tipo": "continente",
+      "regiao_pai": null
+    },
+    "Lumynia": {
+      "descricao": "Local onde os personagens despertam após o feitiço.",
+      "tipo": "cidade",
+      "regiao_pai": ""
+    },
+    "Nilheim": {
+      "descricao": "Um dos bairros de Nilheim é afetado por água amaldiçoada.",
+      "tipo": "cidade",
+      "regiao_pai": "Vestral"
+    },
+    "Corvin 'n' Coller do bairro dos refugiados": {
+      "descricao": "Uma taverna localizada no bairro dos refugiados, onde Roger precisa de ajuda.",
+      "tipo": "taverna",
+      "regiao_pai": "Nilheim"
+    },
+    "Túnel entre Nilheim e Awanu": {
+      "descricao": "Local onde ocorreu um ataque por parte de um gibbering mouther e trabalhadores da mina aterrorizados.",
+      "tipo": "calabouco",
+      "regiao_pai": null
+    },
+    "Centro Comercial de Nilheim": {
+      "descricao": "Localizado no centro da cidade, com poucas pessoas na rua à noite.",
+      "tipo": "cidade",
+      "regiao_pai": null
+    },
+    "Minas Lhusu e Minas Delhari": {
+      "descricao": "Local onde ocorreram ataques e onde o grupo encontrou corpos de trabalhadores mortos.",
+      "tipo": "mina",
+      "regiao_pai": "Nilheim"
+    },
+    "Monte do Cristal": {
+      "descricao": "Um local elevado onde um cristal envolto em runas se mantém firme contra o sol.",
+      "tipo": "montanha",
+      "regiao_pai": null
+    },
+    "Nexus": {
+      "descricao": "Local onde ocorre o conflito entre Lumynia e o Império Bathedon, com várias barreiras ativas.",
+      "tipo": "cidade",
+      "regiao_pai": null
+    },
+    "Gateway": {
+      "descricao": "Um portal que permite Warp-in.",
+      "tipo": "portal",
+      "regiao_pai": null
+    },
+    "Coffin ‘n’ Coffer": {
+      "descricao": "Um estabelecimento onde Roger, um personagem, fornece informações sobre monstros e navios desconhecidos.",
+      "tipo": "taverna",
+      "regiao_pai": null
+    },
+    "Porto": {
+      "descricao": "Uma cidade próxima à costa onde os personagens recebem relatos de atividades suspeitas, incluindo monstros e navios desconhecidos.",
+      "tipo": "cidade",
+      "regiao_pai": null
+    },
+    "Caverna dos Piratas": {
+      "descricao": "Uma caverna onde suspeitos estavam trazendo cidadãos capturados e onde monstros foram encontrados.",
+      "tipo": "caverna",
+      "regiao_pai": "Nilheim"
+    },
+    "Corvin 'n' Coller": {
+      "descricao": "Um local seguro para Roger Richardson, cercado por imperiais.",
+      "tipo": "loja/taverna",
+      "regiao_pai": "N/A"
+    },
+    "Vila Nascente": {
+      "descricao": "Uma vila com quartos reservados, serviço de quarto e um mordomo.",
+      "tipo": "vila",
+      "regiao_pai": null
+    },
+    "Taverna do pão de queijo": {
+      "descricao": "Local onde Lorenzo oferece trabalho manual e relata sobre atividades suspeitas no cemitério.",
+      "tipo": "taverna",
+      "regiao_pai": null
+    },
+    "Muralha de Velen": {
+      "descricao": "Uma muralha defendida pelos Tal’Darim contra o exército imperial.",
+      "tipo": "defesa",
+      "regiao_pai": null
+    },
+    "Minas Delhari": {
+      "descricao": "Local onde ocorrem ataques misteriosos, com pessoas desaparecendo.",
+      "tipo": "minas",
+      "regiao_pai": null
+    },
+    "Templo": {
+      "descricao": "Local onde corpos são entregues e uma mulher oferece abrigo aos aventureiros.",
+      "tipo": "templo",
+      "regiao_pai": null
+    },
+    "Vilarejo dos pescadores": {
+      "descricao": "Um vilarejo onde a equipe encontrou uma grande carruagem branca para receber a princesa Sarah.",
+      "tipo": "vilarejo",
+      "regiao_pai": "Nilheim"
+    },
+    "Ratfleet": {
+      "descricao": "Um vilarejo que foi transformado em uma prisão mágica.",
+      "tipo": "vilarejo",
+      "regiao_pai": "N/A"
+    },
+    "Refúgio de Tassadar": {
+      "descricao": "Local onde alguns personagens se refugiaram após serem capturados pelos imperiais.",
+      "tipo": "refúgio",
+      "regiao_pai": "N/A"
+    },
+    "Villa Nascente": {
+      "descricao": "Local onde Echo Bárbara e Mordred foram levados pelos imperiais.",
+      "tipo": "vilarejo/castelo",
+      "regiao_pai": "Delhari"
+    },
+    "Castelo de Delhari": {
+      "descricao": "Local onde vários personagens refugiaram-se após serem capturados pelos imperiais.",
+      "tipo": "castelo",
+      "regiao_pai": "N/A"
+    },
+    "Refúgio": {
+      "descricao": "Local onde Rohana esperou por meses até que a equipe chegasse.",
+      "tipo": "refúgio",
+      "regiao_pai": null
+    },
+    "Palácio de Nilheim": {
+      "descricao": "Local onde Galvus desfila e faz um discurso para o povo.",
+      "tipo": "palácio",
+      "regiao_pai": "Nilheim"
+    },
+    "Passagem secreta do palácio": {
+      "descricao": "Caminho usado pelos personagens para escapar do palácio durante a invasão.",
+      "tipo": "passagem",
+      "regiao_pai": "Palácio de Nilheim"
+    },
+    "Lago ao sul de Ty’Ru’Veila": {
+      "descricao": "Local onde Kara chama a equipe para resgatar seu amado.",
+      "tipo": "lago",
+      "regiao_pai": null
+    }
+  },
+  "npcs": {
+    "Tassadar": {
+      "status": "vivo",
+      "descricao": "Um personagem que aparece sem cabelos grisalhos e perna intacta, aliado de Adun.",
+      "relacao": "Amigo",
+      "localizacao": "Aiur",
+      "afiliacao": "Conselho"
+    },
+    "Adun": {
+      "status": "vivo",
+      "descricao": "Um avatar que está envolvido em um feitiço com C'Thulu, Shub-Niggurath e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Blaine": {
+      "status": "vivo",
+      "descricao": "Mensageiro imperial, sem guarda.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus",
+      "afiliacao": null
+    },
+    "Tom Timão": {
+      "status": "vivo",
+      "descricao": "NPC conhecido, mas não mencionado no texto atual.",
+      "relacao": "Neutro",
+      "localizacao": null,
+      "afiliacao": null
+    },
+    "Klee, a Encantora": {
+      "status": "vivo",
+      "descricao": "Uma half-orc jovem com uma voz poderosa que pode encantar os ouvintes.",
+      "relacao": "Neutro",
+      "localizacao": "Nilheim"
+    },
+    "Momodi": {
+      "status": "vivo",
+      "descricao": "Um personagem surpreso com a carta e preocupado com o incidente envolvendo a coroa.",
+      "relacao": "Neutro",
+      "localizacao": "Lumynia"
+    },
+    "Papishan": {
+      "status": "morto",
+      "descricao": "Soldado de Lumynia, encontrado morto na torre.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus",
+      "afiliacao": null
+    },
+    "Lilira, Lady Lilira": {
+      "status": "vivo",
+      "descricao": "NPC conhecida, mas não mencionada no texto atual.",
+      "relacao": "Neutro",
+      "localizacao": null,
+      "afiliacao": null
+    },
+    "Roger": {
+      "status": "vivo",
+      "descricao": "Um aventureiro que recompensou a equipe com dinheiro após uma missão.",
+      "relacao": "Neutro",
+      "localizacao": "Corvin 'n' Coller",
+      "afiliacao": null
+    },
+    "Felicia": {
+      "status": "vivo",
+      "descricao": "Soldado que ajuda a equipe durante a invasão do palácio.",
+      "relacao": "Neutro",
+      "localizacao": "Palácio de Nilheim",
+      "afiliacao": null
+    },
+    "Mordred": {
+      "status": "vivo",
+      "descricao": "Pessoa mencionada na taverna do pão de queijo com ideias para a situação.",
+      "relacao": "Neutro",
+      "localizacao": "Taverna do pão de queijo",
+      "afiliacao": null
+    },
+    "Nadanen": {
+      "status": "vivo",
+      "descricao": "Comerciante que trabalha para o Lorde Rorith, pediu ajuda para transportar pedras preciosas.",
+      "relacao": "Neutro",
+      "localizacao": null
+    },
+    "Klee, a Encantadora": {
+      "status": "vivo",
+      "descricao": "NPC conhecida, mas não mencionada no texto atual.",
+      "relacao": "Neutro",
+      "localizacao": null,
+      "afiliacao": null
+    },
+    "Fenix": {
+      "status": "vivo",
+      "descricao": "Membro do Khala, ajudando o rei durante a batalha.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus",
+      "afiliacao": null
+    },
+    "Audrey Silverwell": {
+      "status": "vivo",
+      "descricao": "Possivelmente uma aliada ou conhecida de Sarah.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus"
+    },
+    "Ruben Greyhair": {
+      "status": "vivo",
+      "descricao": "Companheiro que acompanha a equipe até Lumynia e apresenta o hierarca Tassadar.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus",
+      "afiliacao": ""
+    },
+    "Merilyn": {
+      "status": "vivo",
+      "descricao": "Uma tiefling que dá ordens durante a batalha.",
+      "relacao": "Amiga",
+      "localizacao": "Campo de batalha"
+    },
+    "Kal’selia": {
+      "status": "vivo",
+      "descricao": "Coordena os defensores de Aiur, pede apoio aos aventureiros.",
+      "relacao": "Neutro",
+      "localizacao": "Campo de batalha"
+    },
+    "Rain, capitão Tal’Darim e mestre do Khala": {
+      "status": "vivo",
+      "descricao": "Comandante de Lumynia que é mencionado no pedido de casamento.",
+      "relacao": "Neutro",
+      "localizacao": null,
+      "afiliacao": "Lumynia"
+    },
+    "Theon Silverwell": {
+      "status": "vivo",
+      "descricao": "Tesoureiro real do sultanato de Nilheim.",
+      "relacao": "Neutro",
+      "localizacao": "Palácio de Nilheim"
+    },
+    "Maya, a meia-elfa": {
+      "status": "vivo",
+      "descricao": "Esposa de Theon e guerreira real.",
+      "relacao": "Neutro",
+      "localizacao": "Sala do parlamento do palácio"
+    },
+    "Pedro, o dono da taverna na cidade do porto": {
+      "status": "vivo",
+      "descricao": "Um personagem que guia os jogadores para a caverna.",
+      "relacao": "Neutro",
+      "localizacao": "Cidade do Porto",
+      "afiliacao": null
+    },
+    "Guarda": {
+      "status": "vivo",
+      "descricao": "Um guarda que reage aos personagens e pede para eles investigarem a caverna.",
+      "relacao": "Neutro",
+      "localizacao": "Entrada da Caverna dos Piratas",
+      "afiliacao": null
+    },
+    "Echo Bárbara": {
+      "status": "vivo",
+      "descricao": "Líder dos Acólitos do Sétimo Céu, uma equipe que busca preservar o futuro de Velen.",
+      "relacao": "Amigável",
+      "localizacao": "Corvin 'n' Coller"
+    },
+    "Villier": {
+      "status": "vivo",
+      "descricao": "Um monge que bebe demais e se considera em treinamento.",
+      "relacao": "Neutro",
+      "localizacao": "Corvin 'n' Coller"
+    },
+    "Montoya (Hashal’Kiran)": {
+      "status": "vivo",
+      "descricao": "Capitã das forças armadas de Nilheim.",
+      "relacao": "Neutro",
+      "localizacao": "Palácio de Nilheim",
+      "afiliacao": null
+    },
+    "Bárbara": {
+      "status": "vivo",
+      "descricao": "Lidera a equipe e oferece ajuda com recursos e alojamento.",
+      "relacao": "Neutro",
+      "localizacao": "Vila Nascente"
+    },
+    "Telami": {
+      "status": "vivo",
+      "descricao": "Secretária que confirma os quartos reservados para a equipe na Vila Nascente.",
+      "relacao": "Neutro",
+      "localizacao": "Vila Nascente",
+      "afiliacao": "Casa"
+    },
+    "Carlisle": {
+      "status": "vivo",
+      "descricao": "Retentor que cuidará dos itens deixados na Vila Nascente.",
+      "relacao": "Neutro",
+      "localizacao": "Vila Nascente",
+      "afiliacao": null
+    },
+    "Lorenzo": {
+      "status": "vivo",
+      "descricao": "Dono da taverna que oferece trabalho manual e relata sobre atividades suspeitas no cemitério.",
+      "relacao": "Neutro",
+      "localizacao": "Taverna do pão de queijo",
+      "afiliacao": null
+    },
+    "Rain": {
+      "status": "morto",
+      "descricao": "Um Khalai que lutou contra os imperiais e foi morto durante a batalha.",
+      "relacao": "Neutro",
+      "localizacao": "N/A",
+      "afiliacao": null
+    },
+    "Vorazun": {
+      "status": "vivo",
+      "descricao": "Traidor Tal’Darim, responsável pela morte de Rain.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus",
+      "afiliacao": null
+    },
+    "Karax": {
+      "status": "vivo",
+      "descricao": "Possivelmente um membro do Pylon, responsável por Warp-in.",
+      "relacao": "Neutro",
+      "localizacao": "Gateway",
+      "afiliacao": null
+    },
+    "Aldaris": {
+      "status": "vivo",
+      "descricao": "Capitão Tal’Darim, auxiliando Rain na batalha.",
+      "relacao": "Neutro",
+      "localizacao": "Muralha de Velen",
+      "afiliacao": null
+    },
+    "Blaine, do Espetáculo Miráculo": {
+      "status": "vivo",
+      "descricao": "Chanceler de Bathedon que apresenta termos de paz a Tassadar.",
+      "relacao": "Neutro",
+      "localizacao": null,
+      "afiliacao": "Imperador de Bathedon"
+    },
+    "Matias": {
+      "status": "vivo",
+      "descricao": "Homem do templo que cuida dos corpos e oferece abrigo.",
+      "relacao": "Neutro",
+      "localizacao": "Templo",
+      "afiliacao": null
+    },
+    "Otélia": {
+      "status": "vivo",
+      "descricao": "Mulher do templo que oferece abrigo aos aventureiros.",
+      "relacao": "Neutro",
+      "localizacao": "Templo",
+      "afiliacao": null
+    },
+    "Diastrophism": {
+      "status": "vivo",
+      "descricao": "Um mago mascarado que liderava os cultistas e planejava trazer Surtr de volta.",
+      "relacao": "inimigo",
+      "localizacao": "Nexus"
+    },
+    "Phobos": {
+      "status": "vivo",
+      "descricao": "Um dos discípulos de Diastrophism que ajudou na invocação do cristal vermelho.",
+      "relacao": "inimigo",
+      "localizacao": "Nexus"
+    },
+    "Belias": {
+      "status": "vivo",
+      "descricao": "Um ser poderoso que foi invocado por Diastrophism e posteriormente derrotado pela equipe.",
+      "relacao": "inimigo",
+      "localizacao": "Nexus"
+    },
+    "Sarah Moonstone": {
+      "status": "vivo",
+      "descricao": "A princesa de Bathedon que foi enviada para Lumynia sob a proteção da equipe.",
+      "relacao": "aliado",
+      "localizacao": "Nexus"
+    },
+    "Sarah": {
+      "status": "vivo",
+      "descricao": "Princesa de Velen, determinada a proteger seu reino.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus"
+    },
+    "Galvus": {
+      "status": "vivo",
+      "descricao": "Futuro imperador de Nilheim, oficial do exército.",
+      "relacao": "Neutro",
+      "localizacao": "Palácio de Nilheim",
+      "afiliacao": null
+    },
+    "Shakuras": {
+      "status": "vivo",
+      "descricao": "Membro do Khala, morta por traidores Tal’Darim.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus",
+      "afiliacao": null
+    },
+    "Constantine": {
+      "status": "vivo",
+      "descricao": "Chanceler do Império Bathedon, figura importante na corte imperial.",
+      "relacao": "Neutro",
+      "localizacao": "Nexus"
+    },
+    "Galvus II, Capitão": {
+      "status": "vivo",
+      "descricao": "Um avatar que está envolvido em um feitiço com C'Thulu, Shub-Niggurath e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Audrey Silverwell, Sultana": {
+      "status": "preso",
+      "descricao": "Sultana de Aiur que foi presa pelos imperiais no quarto.",
+      "relacao": "Neutro",
+      "localizacao": "N/A"
+    },
+    "Roger Richardson": {
+      "status": "ativo",
+      "descricao": "Dono do Corvin 'n' Coller, cercado por imperiais.",
+      "relacao": "Neutro",
+      "localizacao": "Corvin 'n' Coller"
+    },
+    "Rohana": {
+      "status": "vivo",
+      "descricao": "Membro do refúgio que esperou por meses até a equipe chegar.",
+      "relacao": "Neutro",
+      "localizacao": "Refúgio",
+      "afiliacao": null
+    },
+    "Kara": {
+      "status": "vivo",
+      "descricao": "Membro da equipe que chama a equipe para resgatar seu amado.",
+      "relacao": "Neutro",
+      "localizacao": "Lago ao sul de Ty’Ru’Veila",
+      "afiliacao": null
+    },
+    "Vult": {
+      "status": "vivo",
+      "descricao": "Um avatar que está envolvido em um feitiço com C'Thulu, Shub-Niggurath e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Galehollow": {
+      "status": "vivo",
+      "descricao": "Um companheiro de Vult que lamenta a separação do amado e ajuda em busca dos cristais.",
+      "relacao": "Amigo",
+      "localizacao": "Espada"
+    },
+    "Ascian": {
+      "status": "vivo",
+      "descricao": "Um avatar que está envolvido em um feitiço com C'Thulu, Shub-Niggurath e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Valravn": {
+      "status": "vivo",
+      "descricao": "Um avatar que está envolvido em um feitiço com C'Thulu, Shub-Niggurath e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Ruben": {
+      "status": "vivo",
+      "descricao": "Lidera os defensores, observa a barreira e o gigante.",
+      "relacao": "Neutro",
+      "localizacao": "Campo de batalha"
+    },
+    "Jeff Raynwall (Bowslinger)": {
+      "status": "vivo",
+      "descricao": "Avatar de Tyr, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Jane Dallion (Blackjane)": {
+      "status": "vivo",
+      "descricao": "Avatar de Loki, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Yin": {
+      "status": "vivo",
+      "descricao": "Avatar de Hod, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Yang": {
+      "status": "vivo",
+      "descricao": "Avatar de Frigg, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Furi (Skadi) e Horn": {
+      "status": "vivo",
+      "descricao": "Avatar de Skadi, participa da batalha com seu pet.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Zaya Pluvion (A protetora)": {
+      "status": "vivo",
+      "descricao": "Avatar de Njord, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Sonaria Jilines (Nevasca)": {
+      "status": "vivo",
+      "descricao": "Avatar de Ymir, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Galia 'O espelho' Strenghal": {
+      "status": "vivo",
+      "descricao": "Uma personagem que ajuda Hope a escapar do feitiço.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Lunafreya Adeline Oberron Marquis III": {
+      "status": "vivo",
+      "descricao": "Avatar de Ullr, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Uriel": {
+      "status": "vivo",
+      "descricao": "Avatar de Heimdall, participa da batalha como um dos avatares.",
+      "relacao": "Neutro",
+      "localizacao": "Santuário próximo ao Nexus"
+    },
+    "Hope Morningstar (Lady Death)": {
+      "status": "vivo",
+      "descricao": "Uma avatar que está envolvida no feitiço e tenta escapar.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "C’Thulu": {
+      "status": "vivo",
+      "descricao": "Um primordial que está envolvido em um feitiço com Ascian, Shub-Niggurath e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    },
+    "Shub-Niggurath": {
+      "status": "vivo",
+      "descricao": "Um primordial que está envolvido em um feitiço com C'Thulu, Ascian e Yog-Sothoth.",
+      "relacao": "Neutro",
+      "localizacao": "",
+      "afiliacao": ""
+    }
+  },
+  "quests": [
+    {
+      "nome": "Parar a invasão do império Bathedon",
+      "status": "em_preparacao",
+      "descricao": "Os heróis de Aiur, liderados por Tassadar, devem enfrentar o avanço do império Bathedon e proteger seu reino.",
+      "npcs_envolvidos": [
+        "Tassadar",
+        "Adun"
+      ],
+      "locais_envolvidos": [
+        "Aiur",
+        "Vestral"
+      ]
+    },
+    {
+      "nome": "Busca por Lady Lilira",
+      "status": "em_preparacao",
+      "descricao": "Localizar e proteger Lady Lilira, que desapareceu em Nilheim.",
+      "npcs_envolvidos": [
+        "Momodi",
+        "Papishan",
+        "Lilira, Lady Lilira"
+      ],
+      "locais_envolvidos": [
+        "Nilheim"
+      ]
+    },
+    {
+      "nome": "Encontrar os cristais de luz",
+      "status": "em_preparacao",
+      "descricao": "Vult e Galehollow buscam cristais que se cristalizam quando secam, valendo cerca de 1 gold cada.",
+      "npcs_envolvidos": [
+        "Vult",
+        "Galehollow"
+      ],
+      "locais_envolvidos": []
+    },
+    {
+      "nome": "Resgatar Lady Lilira",
+      "status": "em_preparacao",
+      "descricao": "A missão de resgatar Lady Lilira.",
+      "npcs_envolvidos": [
+        "Papishan"
+      ],
+      "locais_envolvidos": []
+    },
+    {
+      "nome": "Defender o Corvin 'n' Coller do bairro dos refugiados",
+      "status": "em_preparacao",
+      "descricao": "A missão de ajudar Roger a combater os texugos gigantes.",
+      "npcs_envolvidos": [
+        "Roger"
+      ],
+      "locais_envolvidos": [
+        "Corvin 'n' Coller do bairro dos refugiados"
+      ]
+    },
+    {
+      "nome": "Resgatar trabalhadores da mina",
+      "status": "em_preparacao",
+      "descricao": "A missão de resgatar os trabalhadores aterrorizados no túnel.",
+      "npcs_envolvidos": [],
+      "locais_envolvidos": [
+        "Túnel entre Nilheim e Awanu"
+      ]
+    },
+    {
+      "nome": "Investigar os ataques nas minas de Nilheim",
+      "status": "em_preparacao",
+      "descricao": "O grupo deve investigar os ataques e corpos encontrados nas minas, além de encontrar o responsável.",
+      "npcs_envolvidos": [
+        "Mordred"
+      ],
+      "locais_envolvidos": [
+        "Minas Lhusu e Minas Delhari"
+      ]
+    },
+    {
+      "nome": "Entregar as pedras para Nadanen",
+      "status": "em_preparacao",
+      "descricao": "O grupo deve entregar as pedras preciosas recuperadas nas minas a Nadanen.",
+      "npcs_envolvidos": [
+        "Nadanen"
+      ],
+      "locais_envolvidos": [
+        "Minas Lhusu e Minas Delhari"
+      ]
+    },
+    {
+      "nome": "Investigar os bandidos que atacam viajantes",
+      "status": "em_preparacao",
+      "descricao": "O grupo deve investigar um grupo de bandidos que tem atacado viajantes no retorno a Lumynia.",
+      "npcs_envolvidos": [],
+      "locais_envolvidos": [
+        "Lumynia"
+      ]
+    },
+    {
+      "nome": "Investigar o roubo da coroa real",
+      "status": "em_preparacao",
+      "descricao": "A equipe deve confrontar Fenix e descobrir a verdade sobre o roubo da coroa.",
+      "npcs_envolvidos": [
+        "Fenix",
+        "Papishan"
+      ],
+      "locais_envolvidos": [
+        "Nilheim"
+      ]
+    },
+    {
+      "nome": "Recuperar a coroa real",
+      "status": "em_preparacao",
+      "descricao": "A equipe deve recuperar a coroa roubada e resolver o problema com os políticos imperiais.",
+      "npcs_envolvidos": [
+        "Audrey Silverwell",
+        "Ruben Greyhair"
+      ],
+      "locais_envolvidos": [
+        "Nilheim"
+      ]
+    },
+    {
+      "nome": "Defender Aiur contra a invasão batedoniana",
+      "status": "em_preparacao",
+      "descricao": "A defesa de Aiur contra os imperiais Bathedon é o foco principal da sessão.",
+      "npcs_envolvidos": [
+        "Adun",
+        "Kal’selia",
+        "Ruben",
+        "Vult",
+        "Valravn"
+      ],
+      "locais_envolvidos": [
+        "Campo de batalha",
+        "Nexus",
+        "Trono de Aiur"
+      ]
+    },
+    {
+      "nome": "Investigar a história de Adun e a criação do Khala",
+      "status": "em_preparacao",
+      "descricao": "Os personagens são encaminhados por Tassadar para conhecer a história de Adun, o fundador do Khala.",
+      "npcs_envolvidos": [
+        "Tassadar",
+        "Ruben Greyhair"
+      ],
+      "locais_envolvidos": [
+        "Nexus"
+      ]
+    },
+    {
+      "nome": "Parar a água amaldiçoada",
+      "status": "em_preparacao",
+      "descricao": "Investigar e parar a Spawning Pool na água dos bairros de Nilheim.",
+      "npcs_envolvidos": [],
+      "locais_envolvidos": [
+        "Nilheim"
+      ]
+    },
+    {
+      "nome": "Recuperar o amuleto desaparecido",
+      "status": "em_preparacao",
+      "descricao": "Encontrar e recuperar o colar real roubado da tesouraria do sultanato.",
+      "npcs_envolvidos": [
+        "Theon Silverwell",
+        "Maya, a meia-elfa"
+      ],
+      "locais_envolvidos": [
+        "Palácio de Nilheim"
+      ]
+    },
+    {
+      "nome": "Investigar os ataques de piratas e criaturas monstruosas na cidadela do Porto",
+      "status": "em_preparacao",
+      "descricao": "Os jogadores devem investigar a caverna próxima à cidade do porto, onde suspeitos podem estar trazendo cidadãos capturados.",
+      "npcs_envolvidos": [
+        "Roger",
+        "Rain, capitão Tal’Darim e mestre do Khala"
+      ],
+      "locais_envolvidos": [
+        "Cidade do Porto",
+        "Entrada da Caverna dos Piratas"
+      ]
+    },
+    {
+      "nome": "Investigar o roubo do colar de Maya",
+      "status": "em_preparacao",
+      "descricao": "Os jogadores devem investigar a caverna ao norte de Varuda, onde os goblins foram pagos com ouro de Nilheim.",
+      "npcs_envolvidos": [
+        "Gromelo"
+      ],
+      "locais_envolvidos": [
+        "Caverna ao norte de Varuda"
+      ]
+    },
+    {
+      "nome": "Investigar a caverna dos Piratas",
+      "status": "em_preparacao",
+      "descricao": "A equipe foi encarregada de investigar a caverna e lidar com suspeitos e monstros.",
+      "npcs_envolvidos": [
+        "Roger"
+      ],
+      "locais_envolvidos": [
+        "Caverna dos Piratas"
+      ]
+    },
+    {
+      "nome": "Conversar com Mordred sobre sua nova equipe",
+      "status": "em_preparacao",
+      "descricao": "A equipe foi convidada a se juntar à nova equipe de aventureiros liderados por Mordred.",
+      "npcs_envolvidos": [
+        "Mordred"
+      ],
+      "locais_envolvidos": [
+        "Corvin 'n' Coller"
+      ]
+    },
+    {
+      "nome": "Defender a muralha de pedra",
+      "status": "em_preparacao",
+      "descricao": "Formar um batalhão para defender a muralha de pedra contra as tropas imperiais.",
+      "npcs_envolvidos": [
+        "Tassadar",
+        "Vorazun",
+        "Felicia"
+      ],
+      "locais_envolvidos": [
+        "Nexus"
+      ]
+    },
+    {
+      "nome": "Defender a muralha de Velen contra o exército imperial",
+      "status": "em_preparacao",
+      "descricao": "Os Tal’Darim estão em batalha para defender a muralha de Velen.",
+      "npcs_envolvidos": [
+        "Tassadar",
+        "Rain",
+        "Aldaris",
+        "Vorazun"
+      ],
+      "locais_envolvidos": [
+        "Muralha de Velen"
+      ]
+    },
+    {
+      "nome": "Investigar as atividades nas minas de Delhari",
+      "status": "em_preparacao",
+      "descricao": "A equipe deve investigar os ataques misteriosos e desaparecimentos nas minas.",
+      "npcs_envolvidos": [],
+      "locais_envolvidos": [
+        "Minas Delhari"
+      ]
+    },
+    {
+      "nome": "Confrontar os cultistas na floresta da névoa",
+      "status": "em_preparacao",
+      "descricao": "A equipe deve enfrentar os cultistas que estão atuando nas ruínas de Jilenfell.",
+      "npcs_envolvidos": [],
+      "locais_envolvidos": [
+        "Ruínas de Jilenfell"
+      ]
+    },
+    {
+      "nome": "Defender a Princesa Sarah",
+      "status": "em_preparacao",
+      "descricao": "A equipe deve proteger a princesa Sarah de Lumynia até o dia do contrato com o Império Bathedon.",
+      "npcs_envolvidos": [
+        "Tassadar",
+        "Sarah Moonstone"
+      ],
+      "locais_envolvidos": [
+        "Nexus"
+      ]
+    },
+    {
+      "nome": "Resgate de Sarah",
+      "status": "em_preparacao",
+      "descricao": "A equipe deve resgatar a princesa Sarah, que foi capturada pelo Chanceler Constantine.",
+      "npcs_envolvidos": [
+        "Sarah",
+        "Constantine"
+      ],
+      "locais_envolvidos": [
+        "Nexus"
+      ]
+    },
+    {
+      "nome": "Recuperar o anel de Adun",
+      "status": "em_preparacao",
+      "descricao": "Tassadar pede aos PCs que levem o anel de Adun para Rain, que está em um refúgio em Nilheim.",
+      "npcs_envolvidos": [
+        "Tassadar",
+        "Rain"
+      ],
+      "locais_envolvidos": [
+        "Nexus",
+        "Nilheim"
+      ]
+    },
+    {
+      "nome": "Resgate de personagens importantes",
+      "status": "em_preparacao",
+      "descricao": "A equipe precisa resgatar vários personagens que foram capturados pelos imperiais, incluindo Audrey Silverwell e outros.",
+      "npcs_envolvidos": [
+        "Audrey Silverwell",
+        "Roger Richardson"
+      ],
+      "locais_envolvidos": [
+        "Ratfleet",
+        "Castelo de Delhari"
+      ]
+    },
+    {
+      "nome": "Reconstrução da Armada Dourada",
+      "status": "em_preparacao",
+      "descricao": "Construir um dispersor etéreo e coletar símbolos da Hierarquia de Aiur para trazer moral à Nilheim.",
+      "npcs_envolvidos": [
+        "Rohana",
+        "Rain"
+      ],
+      "locais_envolvidos": [
+        "Refúgio"
+      ]
+    },
+    {
+      "nome": "Resgate da Sultana Audrey",
+      "status": "em_preparacao",
+      "descricao": "Enfrentar a invasão imperial no palácio e resgatar a sultana.",
+      "npcs_envolvidos": [
+        "Montoya",
+        "Felicia"
+      ],
+      "locais_envolvidos": [
+        "Palácio de Nilheim"
+      ]
+    },
+    {
+      "nome": "Resgate do amado de Kara",
+      "status": "em_preparacao",
+      "descricao": "Encontrar e resgatar o amado de Kara, capturado por um feiticeiro.",
+      "npcs_envolvidos": [
+        "Kara"
+      ],
+      "locais_envolvidos": [
+        "Lago ao sul de Ty’Ru’Veila"
+      ]
+    },
+    {
+      "nome": "Confronto com primordiais",
+      "status": "em_preparacao",
+      "descricao": "Os personagens enfrentam Shub-Niggurath, C'Thulu e Yog-Sothoth.",
+      "npcs_envolvidos": [
+        "Shub-Niggurath",
+        "C’Thulu",
+        "Yog-Sothoth"
+      ],
+      "locais_envolvidos": [
+        "Lumynia"
+      ]
+    }
+  ]
+}
